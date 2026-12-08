@@ -2,6 +2,9 @@
 
 # Laravel Zero CLI
 
+> [!WARNING]
+> **Abandoned.** laravel-zero-cli is replaced by **[laravel-zero-cli-rust](https://github.com/jeffersongoncalves/laravel-zero-cli-rust)**: the same `laravel-zero-cli` command as one native binary, no PHP needed, writing byte-identical projects. Install it with `scoop bucket add laravel-zero-cli-rust https://github.com/jeffersongoncalves/laravel-zero-cli-rust` then `scoop install laravel-zero-cli-rust`, or download it from its [releases](https://github.com/jeffersongoncalves/laravel-zero-cli-rust/releases). Run `composer global remove jeffersongoncalves/laravel-zero-cli` first so the two `laravel-zero-cli` commands don't clash. This repository is archived and gets no more updates.
+
 Scaffold a new Laravel Zero CLI project with the whole release pipeline already
 wired: PHAR build, self-update, git-cliff changelog, CI, and the conventions
 shared by the 16 `*-cli` projects in this account.
